@@ -18,5 +18,7 @@ Con GymFitapp podras:
 
 &nbsp;
 
+Para empezar a utilizar el programa, consulta la guía de [Primeros pasos](<Primerospasos.md>) o explora todas las funciones en el apartado de [Uso de la aplicación](<Uso.md>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Generador de ayuda con todas las funciones](<https://www.helpndoc.com/es/descubrir-funciones/>)_

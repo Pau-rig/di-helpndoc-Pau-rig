@@ -18,5 +18,9 @@ Como limpiar el formulario sin perder datos:
 1. Se abrirá una ventan emergente de Confirmar borrado con el aviso: \<\<¿Seguro de borrar todos los campos ? Se borran todos los ampos y no podrá recuperar los datos\>\>.
 1. Pulsa Aceptar unicamente si estas segura de vaciar los campos, o Calcelar par conservar todo que habías escrito.
 
+&nbsp;
+
+![Image](<lib/confirmar\_borrado.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Herramienta de creación de ayuda potente y fácil de usar para documentos Markdown](<https://www.helpndoc.com/es/descubrir-funciones/importar-exportar-markdown-usando-herramienta-creacion-documentacion-ayuda-helpndoc/>)_

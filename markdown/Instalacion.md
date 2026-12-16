@@ -6,6 +6,7 @@ Los requisitos para poder instalar esta aplicación es:
 * Entorno Java: Java Runtime Environment (JRE) 17 o superios instalado.
 * Pantalla con resolución mínima de 1280x720 píxeles para visualizar correctamente la aplicación.
 * Memoria RAM: 4 GB mínimos recomendados.
+* Asegurate que estemos intalado la version 1.0.0.
 
 &nbsp;
 
